@@ -1,0 +1,762 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kettle &amp; Crumbs — Brewed with Character. Served with Soul.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="535338902c1674e7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#FCF9F2',
+        'espresso-brown': '#1B3B2B',
+        'muted-sage-green': '#994626',
+        'champagne-beige': '#E5E2DB',
+        'soft-gold': '#C59B5F',
+        'sage-deep': '#2D4D3C',
+        'sage-ink': '#002113',
+        'gold-deep': '#7A5823',
+        'gold-ink': '#291800',
+        'ivory-soft': '#F6F3EC',
+        'ivory-border': '#C1C8C2',
+        'espresso-muted': '#2D4D3C',
+        'success': '#2D4D3C',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#032517',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D5FAE2',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#7A5823',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#FCF9F2',
+        'light-surface-container-low': '#F6F3EC',
+        'light-surface-container': '#F0EEE7',
+        'light-surface-container-high': '#E5E2DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-on-surface': '#1C1C18',
+        'light-on-surface-variant': '#424843',
+        'light-outline': '#727973',
+        'light-outline-variant': '#C1C8C2',
+        'dark-primary': '#ABCFB8',
+        'dark-on-primary': '#163627',
+        'dark-primary-container': '#1B3B2B',
+        'dark-on-primary-container': '#D5FAE2',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFDBCF',
+        'dark-tertiary': '#ECBF7F',
+        'dark-on-tertiary': '#442B00',
+        'dark-surface': '#131410',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#1B3B2B',
+        'dark-surface-container-high': '#2D4D3C',
+        'dark-surface-bright': '#3A3935',
+        'dark-on-surface': '#F3F0E9',
+        'dark-on-surface-variant': '#E5E2DB',
+        'dark-outline': '#8B928C',
+        'dark-outline-variant': '#424843',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+        'image-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.25, 0.8, 0.25, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:opsz,wght@5..1200,400;5..1200,600;5..1200,700&amp;family=Poppins:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: no-preference) {
+      .fade-enter {
+        animation: kcFadeUp 480ms cubic-bezier(0.2, 0, 0, 1) both;
+      }
+      @keyframes kcFadeUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-champagne-beige selection:text-espresso-brown">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Minimalist Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold rounded">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-display text-title-md">K</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-tight">Kettle &amp; Crumbs</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep hidden sm:inline">Brewed with Character</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#top" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-soft-gold pb-1">Home</a>
+          <a href="#collections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Menu</a>
+          <a href="#story" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Story</a>
+          <a href="#ingredients" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Ingredients</a>
+          <a href="#gallery" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Gallery</a>
+          <a href="#journal" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Journal</a>
+          <a href="#visit" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#visit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-espresso-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+            <span data-design-text-token="label-lg">Reserve a Table</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#top" class="font-label text-label-lg text-light-primary py-gutter-xs">Home</a>
+          <a href="#collections" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Our Menu</a>
+          <a href="#story" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Our Story</a>
+          <a href="#ingredients" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Our Ingredients</a>
+          <a href="#gallery" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Gallery</a>
+          <a href="#journal" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Journal</a>
+          <a href="#visit" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Contact &amp; Reservations</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- A. Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-lg pt-gutter-lg pb-section-sm md:pb-section">
+        <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-espresso-brown">
+          <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[540px]">
+            <div class="lg:col-span-6 p-gutter-xl md:p-section-sm flex flex-col justify-center gap-gutter-lg bg-espresso-brown text-warm-ivory z-10 fade-enter">
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-soft-gold uppercase tracking-widest">Specialty Café &amp; Indian Fusion Kitchen</span>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">A Little More Than Just a Café.</h1>
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-champagne-beige max-w-prose text-pretty">Where exceptional brews meet extraordinary bites. Discover a world of thoughtfully crafted beverages and contemporary Indian flavours.</p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#signature" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-warm-ivory text-espresso-brown font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-beige focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+                  <span data-design-text-token="label-lg">Explore Our Menu</span>
+                </a>
+                <a href="#story" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full border border-champagne-beige text-warm-ivory bg-transparent font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+                  <span data-design-text-token="label-lg">Discover Our Story</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 relative min-h-[320px] lg:min-h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCUB2G53oYZze5P46WfM2GQ5EfYJxmMJeI8fCxNTkFrqkhoK7D2efRZ3HL6esRILt3-bjKjfSNhaqfir4u0r41AjFaNtkNjVw9_QfjdykhSQNCxNgo6A0aCkZ2geNR-hsEQR_GKMI8IzGCx4-qXLJ3VWZAOORH0pGtFMPu5A803eCOWBN9fE7vluO8xTc0UctSMOiX3F4aM2BYMI-CAit-0DUzk8mJsvZE9u8o1cRiS0WieOcdQNYI89sE" alt="Kettle &amp; Crumbs specialty latte art, layered iced matcha, and tandoori paneer sourdough spread" class="w-full h-full object-cover" data-stitch-original-src="73da75c04d15936a===../../images/hero_cafe_spread.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- B. Signature Collections -->
+      <section id="collections" class="max-w-7xl mx-auto px-gutter-lg py-section-sm md:py-section border-t border-light-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">Curated Pourings</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Signature Collections</h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Four distinct beverage crafts—from single-origin espresso and ceremonial matcha to traditional Indian infusions and thick gourmet shakes.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Specialty Coffee -->
+          <a href="#art-of-coffee" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden transition-colors duration-state-change ease-state-change hover:border-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCK-nU4kWDJhRAedIuJ6awSjPWx84mjvip5MTyoTmkT0Yj8Ars82R1F6Lr4duYiO32o2pCG1c_tGB6HlEZxBBQTWiqClP4Z7nshPIettKdfomLIEXolANXjZLiybrF-mZ7yz9myFtN45Lw_jAHoP701JuAhJZP0WeSAifHDMU3ACsZvEZDn0rmF5fmk_E85TxUXpzYn_D5QlPOERUdSNDthICV4qdceUB0cbz6WMmQ8Rbfm95x9lrfiTsJI4Bf6XbrXscLYpdc" alt="Barista pouring latte art into ceramic cup" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" loading="lazy" data-stitch-original-src="b45f32a8c4d465b6===../../images/collection_specialty_coffee.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Specialty Coffee</h3>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Arabica espresso classics, slow cold brews, and precision pour-overs from ₹140.</p>
+            </div>
+          </a>
+
+          <!-- Artisanal Tea -->
+          <a href="#signature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden transition-colors duration-state-change ease-state-change hover:border-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX9AVdEh-316ag5XUuV2V6UghGAW6tXciX6rOvtJr0cn5THy7aZnK5VIg07igl5XpPtLe3rRS53b9N2cQjgMYe6Gsb6WJkPphCnaAVYg_vy_a6JClTprIzOTZBuOYjk7Hd6msZK6qzoulIDnqJBKdDi2DHjWhu1IQVb1OQlWBo7po96S6e4xjFliBcpLuIr1t3lBKjVzgH4cErjYfxGVm9aXmxtou1zgWXWYB4wOj4MXVx8aKWmqzt-6-DC5ykZtk5QeE" alt="Glass teapot pouring golden Kashmiri kahwa tea with cardamom" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" loading="lazy" data-stitch-original-src="1d8fb06e439002cf===../../images/collection_artisanal_tea.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Artisanal Tea</h3>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Classic masala chai, Kashmiri kahwa, loose-leaf infusions, and berry coolers from ₹150.</p>
+            </div>
+          </a>
+
+          <!-- Premium Matcha -->
+          <a href="#signature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden transition-colors duration-state-change ease-state-change hover:border-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBy8pDzDyeOumq_h2mXXaGsWediSP9Tu6n-FVp2e4RXG9eyXKO0EJwhmOZ0xRYAGGExGozTK-f8Ckg7ogGUrXnQCqlVTBUBwPgVC4enx9wtUwgHSptTdVnNedwAmb-WJ7KrJVm1WVh9tgFArY2K_uz4gqjHHGGZa8DpzfC1WTyWnyFpYnWEUfJa7YGGSrpQy7DuV66lcg_I521564IduFwES8eAd38ENxst3Hfh0bJctQWpBR7Cn3uYsZPBqE51pkf_3ZKR" alt="Bamboo whisk and ceramic bowl of frothy Japanese matcha" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" loading="lazy" data-stitch-original-src="c5705fbbe22c8421===../../images/collection_premium_matcha.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Premium Matcha</h3>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Hand-whisked Japanese-style matcha, layered fruit lattes, and dirty matcha from ₹250.</p>
+            </div>
+          </a>
+
+          <!-- Gourmet Milkshakes -->
+          <a href="#signature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden transition-colors duration-state-change ease-state-change hover:border-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-gold">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAddiKGAvBHpFeyIcmhT7x2iNTUGpenQXbyXQGsqJ6Ap7bYLCtKTXSd1rw-84IMdzv5EAVyryb-mykZ73vVwHoJvtt3SDce-58fgChTOoA2KL3QVQm4Eke6Lec08cOUHrTx9NyoeoFo4ZhOYalPX2rZbjKhtpTVgZSVcekHllbVtzVF9HRqpCo30NPmYNL_jHEJltdKRPt5KPL6FEEWvi1QNh4kycMzTzxDPLd7FqPzc19MHrQUH8zRwhjVwEu_1cLKopCsoJ7d" alt="Belgian chocolate and roasted pistachio gourmet milkshakes" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" loading="lazy" data-stitch-original-src="2fe7cedfc5e19cd4===../../images/collection_gourmet_milkshakes.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Gourmet Milkshakes</h3>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Velvety Belgian chocolate, roasted pistachio, and Biscoff shakes from ₹240.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- C. The Kettle Signature Collection -->
+      <section id="signature" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-sm md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">House Originals</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">The Kettle Signature Collection</h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+              Five exclusive creations crafted in-house that define our culinary and beverage identity.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-6 gap-gutter-lg items-stretch">
+            <!-- 1. The Royal Pistachio Latte -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-3 h-full flex flex-col sm:flex-row rounded-lg bg-light-surface-bright border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-soft-gold">
+              <div class="sm:w-52 aspect-square shrink-0 bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC-b-pM-WRmZF9j3H1car4HOVtiQhkrFjKIrEcXfNIf4aHNRyYZr4UphTeswHXGgKo4key5SZgy0Lua_hrtFs6cmPKlDnh416KDS0b4oZ8pss15jpPzUciH2jmMpAaIrwQJ5354qA-gkd7T2lD9YnVU0yBfYWH7I5c_ftCsVmHQFyz-V3Zm-c2HZj4kvE8mH0jlzY8rtTrRGvFuTw2E8SSMEqTq2v52R6sptcHnJZNGAIwqdTmNMEI8HP3Dq2Zd6AeIn1N" alt="The Royal Pistachio Latte topped with crushed pistachios" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="f3a5fcb83279ee33===../../images/sig_royal_pistachio_latte.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+                      <span data-design-text-token="label-md">Kettle Signature</span>
+                    </span>
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Vegetarian" title="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-sage-deep">
+                      <span class="w-2 h-2 rounded-full bg-sage-deep"></span>
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">The Royal Pistachio Latte</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Espresso, pistachio cream and silky milk with a delicate nutty finish.</p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹320</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Hot or Iced · Oat Milk Available</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. The Kyoto Strawberry -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-3 h-full flex flex-col sm:flex-row rounded-lg bg-light-surface-bright border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-soft-gold">
+              <div class="sm:w-52 aspect-square shrink-0 bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8zJ14qtNH_KdEM1cPqg99i2Az_iPABUsuRgkIJ7_3f-_JTaacBSuGwS-X2cs304gMq8k_V-7nNUOaYZ4vmNGZC5J7zJ4JXHK7Ibm51zwhNyyf-gx63DTlxa4YxYTO66MhFJnX6uZ9JbB96Vi8u5qiN2pQIKAqCIsKsig6n58q2ZDJXzLcdl9lchNZBdgMfxS6Mvl2jdM6RJhnQfmUQ3ND5hA3d1x-hiVy-BQHfQ7TAnO5Da5Tjzb5d6B07xD1zg" alt="The Kyoto Strawberry layered matcha and strawberry milk" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="dd87ab454bdbfd75===../../images/sig_kyoto_strawberry.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                      <span data-design-text-token="label-md">Matcha Bar</span>
+                    </span>
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Vegetarian" title="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-sage-deep">
+                      <span class="w-2 h-2 rounded-full bg-sage-deep"></span>
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">The Kyoto Strawberry</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Japanese-style matcha whisked over house strawberry compote and chilled milk.</p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹340</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Iced Only · Dairy or Almond</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Saffron Cloud Latte -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-2 h-full flex flex-col rounded-lg bg-light-surface-bright border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-soft-gold">
+              <div class="aspect-square w-full bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvR14gZoizuL8jvf-AVe3TK4Ray5qcby0OaSEmdaro59ODOGWEzHYJ0J-YqE4axxNO-KDhoRMY0LObyso9WmfpVNt7LoB3OrTvXk2Gx0YEfewdm4hPCaPBGl_C3ORjEebExoP_59qhU1d_yh4NjMOVTJDTpUHAvSKgZSp7-V2_fa3Emm0GS4cRGUtarZ9xfiJrqjSYsvFOx71mRMFnrEmgUKExp-2qfeI9q0fY7rj3r_MJBjbyBJ8PJFPyIP7KzSkToQ" alt="Saffron Cloud Latte with saffron threads and cardamom" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="7f0ae95956afa9f1===../../images/sig_saffron_cloud_latte.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Saffron Cloud Latte</h3>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">₹310</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Espresso, saffron-infused milk and a gentle cardamom finish.</p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-sage-deep">Vegetarian</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Spiced Espresso</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. The Crumbs Overload -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-2 h-full flex flex-col rounded-lg bg-light-surface-bright border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-soft-gold">
+              <div class="aspect-square w-full bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_h79H0VGRNmn_YSLWn1x86lf0RmThOZZi0r-wMyLkJtKu5uNRNx5jNsIKf8_xPHcWFju_ilswz8HVRQUGBAsYZwgHlvjeLNP9prv5UyuSBB7KAbUFDUYN5vLvzV2UGEgU1_UzINf7U9EJrXCcc20X1E_jZM8sFMXw4ymybGJCgCK2OIpRkUdrgRr7eH7xsTQ04mqzq-IkotEWN53URZ-RshEAPa10SOFJoqV3nCX5f2hhMWJAaulQBCLPcUMP" alt="The Crumbs Overload chocolate cookie milkshake" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="55f2f162b59df249===../../images/sig_crumbs_overload.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">The Crumbs Overload</h3>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">₹350</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">A decadent milkshake with Belgian chocolate, cookie crumbs and whipped cream.</p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-sage-deep">Vegetarian</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Gourmet Shake</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. The Kettle Tandoori Melt -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-2 h-full flex flex-col rounded-lg bg-light-surface-bright border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-soft-gold">
+              <div class="aspect-square w-full bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzs68pLU-z5dSJb-ae0BvsJLLl7w-qti-PZVQsZKfUFZShZwl6069AIju5yQwtM7pnFETJaBT85A0E4E4zTyxwrxEzopDAHuKliAW81AYpKLSRYETq7_UMoD9T8VbPy0QtwcCsROLuKT9WlYdw7K6rCR7YFg-aBBu_yr6W0SMEkhjkbKRzLLchPNhQqoLo59HUbnhnH3iQ7tvQEVTufa4TPYOs9y2IgZihLynXxDDqnQJ-AK0HLylgDUX8NriEHqdmwsw" alt="The Kettle Tandoori Melt sourdough sandwich with paneer and cheese" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="aa45f1983bab8f1c===../../images/sig_kettle_tandoori_melt.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">The Kettle Tandoori Melt</h3>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">₹360</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Tandoori paneer, melted cheese and house mint chutney in toasted sourdough.</p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-sage-deep">Vegetarian</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Fusion Kitchen</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. Indian Fusion Kitchen -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section-sm md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">Culinary Speciality</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">The Indian Fusion Kitchen</h2>
+            </div>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Bold regional spices meet contemporary café craft. From slow-fermented sourdough melts to velvety makhani pastas, every plate is built for unhurried conversation.
+            </p>
+
+            <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+              <div class="py-gutter-md flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Desi Pesto Pasta</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fresh coriander-basil pesto, roasted pine nuts &amp; aged cheese.</p>
+                </div>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">₹340</span>
+              </div>
+              <div class="py-gutter-md flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Butter Chicken-inspired Sliders</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Toasted brioche buns, spiced tomato makhani &amp; pickled onions.</p>
+                </div>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">₹360</span>
+              </div>
+              <div class="py-gutter-md flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tandoori Paneer Sourdough</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Char-grilled paneer, caramelised onions &amp; house green chutney.</p>
+                </div>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">₹320</span>
+              </div>
+            </div>
+
+            <div>
+              <a href="#visit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-light-primary text-light-primary bg-transparent font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-high">
+                <span data-design-text-token="label-lg">View Full Fusion Menu</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCcVXNE2iQpRK0kqfFfLMB-woWpus2iQb5NUz8NoCdlv1mBLuvfdueKAnB_NI0HsEwVzgxflEYsRKHuRKBuG80Df3wCY90QfDBltaLsewIxzcrfG2By-BSSXlpNWjpzIDva6XSsoyZd6Bgb5JKHNsc_muOfTj_Q5cfATya0NYvEYeXsWNA362UJagJwQNJdsQwl8wcewYmTtxsYtXoPggIGd0fQ3yF-qJafvbIAsayPvxXfmZjcB3VMs1KBP-f9xCoyQ" alt="Indian fusion Desi Pesto Pasta in ceramic bowl" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="4f36ff46148ef965===../../images/fusion_desi_pesto_pasta.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzuzZV_CDMV2W8HkK1pk3BXZtZPkJKe5QrCSEDD-4KU-BCT4NxPHcBXwh8vQmHnnk6hAA_yjtGLAlPh2AOoNedp3KA2oFYZ9A1mhNubsyvmHL2uouK8tnEOb1DnRKcbQo_OP0CxQuYIsd9PRxHbHEtmzZwsrNKckF76TX3-ro7I2zroVqN47ulnBqCYQIyXqOxTK4GHA4P-qOndTHGA_y_6LlwwWWriAt6Xw6pUlti_GL1WLeRgnM4LyZxfjW7FeUd7ab7JQSSFA" alt="Butter Chicken-inspired Sliders on stoneware platter" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="a0a416abdd0614fc===../../images/fusion_butter_chicken_sliders.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. The Art of Coffee -->
+      <section id="art-of-coffee" class="bg-espresso-brown text-warm-ivory py-section-sm md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 rounded-lg overflow-hidden border border-dark-outline-variant aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgPKOoRvxMcvo6WVf4jS19ikmkdxPp9JhATfE-TUNsc2ghY0is9o2oPGPUjL0L7TnCx0lHr3IzKpS-WwqXbS-Jw6NLg-e5h_aTFPWu472P34Kwc9EmnQBU-lVC6pk01Hkhf7KmkAosntzGZk7FUh5KMv_Z8afJ5yti3KldRJmK9RtuGp8Z1JRHHRHqWyuWvIo6k4hIbFkj5RfOKC6zN6u-RHClJ2Oq1NRV2dSAenZthrDjdiPJtypfE6Twvr7T9W1r" alt="V60 glass pour-over coffee brewing on a brass stand" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="161d9a97aabbe849===../../images/art_of_coffee_pourover.jpg">
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-soft-gold uppercase tracking-widest">Roast &amp; Extraction</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-ivory">The Art of Coffee</h2>
+            </div>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-champagne-beige text-pretty">
+              Every cup begins with carefully selected Arabica beans—roasted in light, medium, and dark profiles to match your preferred extraction, from bright pour-overs to velvety espresso.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Brewing Methods</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-champagne-beige">Espresso, 18-hour cold brew, and precision hand pour-over.</p>
+              </div>
+              <div class="p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Milk Options</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-champagne-beige">Whole dairy, skimmed milk, barista oat milk, and almond milk.</p>
+              </div>
+              <div class="p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Bean Profiles</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-champagne-beige">Single-origin lots and balanced house blends across three roasts.</p>
+              </div>
+              <div class="p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Customisations</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-champagne-beige">Extra espresso shot, tailored sweetness, and house-made syrups.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. Premium Ingredients -->
+      <section id="ingredients" class="max-w-7xl mx-auto px-gutter-lg py-section-sm md:py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">Honest Provenance</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Premium Ingredients</h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Thoughtfully chosen staples—from Japanese-style matcha and loose-leaf teas to roasted pistachios, Belgian chocolate, and house-infused syrups.
+          </p>
+        </div>
+
+        <div class="rounded-xl overflow-hidden border border-light-outline-variant mb-gutter-xl aspect-[16/7] bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMMG4MN82EDU3X2DhbxG7SPKftL_lAIFBvX1Vo-DqITQeRMQE4yo-olh_3RDwCwUsk562hVHtKr1nb-J2NdhiM6pCYg4H02M-VZkjBjxg6S8KxbHWsRHo44N1GQfLw6dtJBYltj29HYKxa6S1t_juMsLNFJ-zqneJIFnR-6oTNFPIz0M95Yzr9JxZqQpXK90XRFbb2bL9hCWfAqnb_Cx9dA7RSgeiKeebLOsGpC3vLT7E7RERBuNN2nlN5wmcs" alt="Overhead flatlay of roasted coffee beans, matcha powder, loose-leaf tea, saffron, pistachios, and dark chocolate" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="00947080ca0c6148===../../images/ingredients_flatlay.jpg">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-gold-deep" aria-hidden="true">coffee</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Coffee Beans &amp; Roasts</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Selected Arabica blends roasted for clarity, sweetness, and balanced crema.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-sage-deep" aria-hidden="true">eco</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tea Leaves &amp; Matcha</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Whole-leaf teas, Indian spice blends, and vibrant Japanese-style matcha.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-gold-deep" aria-hidden="true">water_drop</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dairy &amp; Plant Milks</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fresh farm dairy alongside silky barista oat and almond milk options.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-gold-deep" aria-hidden="true">bakery_dining</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Chocolate, Pistachio &amp; Syrups</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Belgian chocolate, roasted pistachio cream, saffron, and house-made syrups.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. Brand Story -->
+      <section id="story" class="bg-light-surface-container border-y border-light-outline-variant py-section-sm md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">Our Philosophy</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Brewed with Character. Served with Soul.</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Kettle &amp; Crumbs is a destination where global beverage culture meets contemporary Indian flavours—crafted for unhurried mornings, creative workdays, and warm evening gatherings.
+            </p>
+          </div>
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <div class="p-gutter-lg rounded-lg bg-light-surface-bright border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Quality</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Carefully sourced beans, rich milk, and honest kitchen staples.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-light-surface-bright border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Creativity</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Signature pours and contemporary Indian fusion plates.</p>
+            </div>
+            <div class="p-gutter-lg rounded-lg bg-light-surface-bright border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Experience</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Warm hospitality in a calm, thoughtfully lit café space.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Gallery & Journal Preview -->
+      <section id="gallery" class="max-w-7xl mx-auto px-gutter-lg py-section-sm md:py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">Atmosphere &amp; Craft</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Inside Kettle &amp; Crumbs</h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Walnut counters, brushed brass accents, and sunlight across quiet corners built to work, meet, or linger.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+          <div class="md:col-span-8 rounded-lg overflow-hidden border border-light-outline-variant aspect-[16/9] bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3sFVupRg3BhvLqlXq9VWTgOvqrhffMbFr2XSS69jZHAiHuItKZCExK58bkpt6uSjDyI1m--FL-wYbSOAxA69KQZV1Dr504cAE-iHi-oX6QV79UoM3eYQlViQOCIaZkAt9qHdOUsvjcLfTmRgYNxQ6OwoDuCINa6127lwkS8FYqwpbyFqrkY25ORqAYFc4lg6F2MQGtkZOU3SeqkID5axIkMWoUZbQdGy5Q6Al5uDqrpS2BL_u-u4j7HmHgUWpnYqV" alt="Kettle &amp; Crumbs luxury cafe interior with walnut wood and brass espresso bar" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="051c083599a3cb33===../../images/cafe_interior_ambience.jpg">
+          </div>
+          <div class="md:col-span-4 grid grid-cols-2 md:grid-cols-1 gap-gutter-lg">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant aspect-[4/3] md:aspect-[16/9] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC-b-pM-WRmZF9j3H1car4HOVtiQhkrFjKIrEcXfNIf4aHNRyYZr4UphTeswHXGgKo4key5SZgy0Lua_hrtFs6cmPKlDnh416KDS0b4oZ8pss15jpPzUciH2jmMpAaIrwQJ5354qA-gkd7T2lD9YnVU0yBfYWH7I5c_ftCsVmHQFyz-V3Zm-c2HZj4kvE8mH0jlzY8rtTrRGvFuTw2E8SSMEqTq2v52R6sptcHnJZNGAIwqdTmNMEI8HP3Dq2Zd6AeIn1N" alt="Royal Pistachio Latte on stone counter" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="f3a5fcb83279ee33===../../images/sig_royal_pistachio_latte.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant aspect-[4/3] md:aspect-[16/9] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzs68pLU-z5dSJb-ae0BvsJLLl7w-qti-PZVQsZKfUFZShZwl6069AIju5yQwtM7pnFETJaBT85A0E4E4zTyxwrxEzopDAHuKliAW81AYpKLSRYETq7_UMoD9T8VbPy0QtwcCsROLuKT9WlYdw7K6rCR7YFg-aBBu_yr6W0SMEkhjkbKRzLLchPNhQqoLo59HUbnhnH3iQ7tvQEVTufa4TPYOs9y2IgZihLynXxDDqnQJ-AK0HLylgDUX8NriEHqdmwsw" alt="Kettle Tandoori Melt plated fresh" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="aa45f1983bab8f1c===../../images/sig_kettle_tandoori_melt.jpg">
+            </div>
+          </div>
+        </div>
+
+        <!-- SEO Journal Teaser Strip -->
+        <div id="journal" class="mt-gutter-xl pt-gutter-xl border-t border-light-outline-variant flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">The Kettle Journal</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Notes on Single-Origin Coffee, Ceremonial Matcha &amp; Indian Fusion</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Long-form stories from our roastery bar and kitchen—exploring extraction ratios, saffron pairings, and sourdough fermentation.</p>
+          </div>
+          <a href="#visit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-light-primary text-light-primary font-label text-label-lg shrink-0 hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Read Our Journal</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- I. Visit Us & Table Reservation Request -->
+      <section id="visit" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-sm md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase tracking-widest">Visit Us</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Reserve Your Corner</h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Join us for morning pour-overs, afternoon matcha, or evening fusion plates. Submit a table request below or reach us directly.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+              <div class="p-gutter-md rounded-md bg-light-surface-bright border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase">Location</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">[Flagship Address Pending]</p>
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-light-primary underline underline-offset-4">Open in Google Maps</a>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-bright border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-gold-deep uppercase">Opening Hours</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">[Mon – Sun: 8:00 AM – 11:00 PM]</p>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Walk-ins &amp; table requests welcome</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="https://wa.me/910000000000" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-espresso-muted transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-gold-deep transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                <span data-design-text-token="label-lg">@kettleandcrumbs</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 p-gutter-xl rounded-lg bg-light-surface-bright border border-light-outline-variant">
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-md">Request a Table</h3>
+            <form id="quick-reservation-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Guest Name</span>
+                <input type="text" required placeholder="Your full name" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone Number</span>
+                <input type="tel" inputmode="numeric" required placeholder="+91 98XXX XXXXX" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Date</span>
+                <input type="date" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Guests</span>
+                <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                  <option value="2">2 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8+ Guests</option>
+                </select>
+              </label>
+
+              <div class="sm:col-span-2 pt-gutter-xs flex flex-col gap-gutter-sm">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-espresso-muted transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Submit Booking Request</span>
+                </button>
+                <p id="reservation-feedback" hidden class="font-body text-body-sm text-sage-deep" role="status">
+                  Thank you. Your table request has been received—our team will confirm availability shortly.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-espresso-brown text-warm-ivory border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-warm-ivory">Kettle &amp; Crumbs</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-champagne-beige">Brewed with Character. Served with Soul. · All prices in INR (illustrative launch menu).</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#collections" class="font-label text-label-md text-champagne-beige hover:text-warm-ivory">Menu</a>
+          <a href="#story" class="font-label text-label-md text-champagne-beige hover:text-warm-ivory">Our Story</a>
+          <a href="#ingredients" class="font-label text-label-md text-champagne-beige hover:text-warm-ivory">Ingredients</a>
+          <a href="#gallery" class="font-label text-label-md text-champagne-beige hover:text-warm-ivory">Gallery</a>
+          <a href="#journal" class="font-label text-label-md text-champagne-beige hover:text-warm-ivory">Blog</a>
+          <a href="#visit" class="font-label text-label-md text-champagne-beige hover:text-warm-ivory">Reservations</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var form = document.getElementById('quick-reservation-form');
+      var feedback = document.getElementById('reservation-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.removeAttribute('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Kettle & Crumbs",
+  "description": "Specialty café & contemporary Indian fusion kitchen. Explore single-origin coffee, ceremonial matcha, signature pours, and reserve a table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
