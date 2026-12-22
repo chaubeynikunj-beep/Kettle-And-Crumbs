@@ -134,7 +134,7 @@ export function ReservationSection() {
               </p>
               <div className="flex flex-wrap items-center gap-3">
                 <a
-                  href="https://maps.google.com"
+                  href="https://www.google.com/maps"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-label text-label-md text-light-primary underline underline-offset-4 hover:text-gold-deep transition-colors w-fit"
@@ -143,7 +143,7 @@ export function ReservationSection() {
                 </a>
                 <span aria-hidden="true" className="text-light-outline-variant">·</span>
                 <a
-                  href="https://maps.google.com/?q=Kettle+%26+Crumbs"
+                  href="https://www.google.com/maps/search/?api=1&query=Kettle+%26+Crumbs"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-label text-label-md text-light-on-surface-variant underline underline-offset-4 hover:text-light-primary transition-colors w-fit"
@@ -177,7 +177,7 @@ export function ReservationSection() {
               <span>Message on WhatsApp</span>
             </a>
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-gold-deep transition-colors duration-[180ms]"

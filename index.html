@@ -34,7 +34,7 @@
     />
     <meta
       property="og:image"
-      content="/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg"
+      content="https://kettleandcrumbs.com/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg"
     />
     <meta
       property="og:image:alt"
@@ -53,7 +53,7 @@
     />
     <meta
       name="twitter:image"
-      content="/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg"
+      content="https://kettleandcrumbs.com/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg"
     />
     <meta
       name="twitter:image:alt"
@@ -76,19 +76,95 @@
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "Organization",
+            "@id": "https://kettleandcrumbs.com/#organization",
+            "name": "Kettle & Crumbs",
+            "url": "https://kettleandcrumbs.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://kettleandcrumbs.com/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg",
+              "width": 1024,
+              "height": 1024
+            },
+            "image": "https://kettleandcrumbs.com/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg",
+            "description": "Specialty café & contemporary Indian fusion kitchen serving single-origin Arabica coffee, ceremonial matcha, artisanal teas, gourmet shakes, and sourdough plates.",
+            "email": "hello@kettleandcrumbs.com",
+            "telephone": "+91-98000-00000",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Flagship Café District",
+              "addressLocality": "New Delhi",
+              "addressRegion": "DL",
+              "postalCode": "110001",
+              "addressCountry": "IN"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "reservations",
+              "telephone": "+91-98000-00000",
+              "availableLanguage": ["English", "Hindi"]
+            },
+            "sameAs": [
+              "https://www.instagram.com/",
+              "https://www.google.com/maps"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://kettleandcrumbs.com/#website",
+            "url": "https://kettleandcrumbs.com/",
+            "name": "Kettle & Crumbs",
+            "description": "Specialty café & contemporary Indian fusion kitchen.",
+            "publisher": {
+              "@id": "https://kettleandcrumbs.com/#organization"
+            },
+            "inLanguage": "en-IN"
+          },
+          {
             "@type": "CafeOrCoffeeShop",
             "@id": "https://kettleandcrumbs.com/#cafe",
             "name": "Kettle & Crumbs",
             "description": "Specialty café & contemporary Indian fusion kitchen serving single-origin Arabica coffee, ceremonial matcha, artisanal teas, gourmet shakes, and sourdough plates.",
             "url": "https://kettleandcrumbs.com/",
+            "image": [
+              "https://kettleandcrumbs.com/src/assets/images/menu_royal_pistachio_latte_1797825062457.jpg",
+              "https://kettleandcrumbs.com/src/assets/images/menu_kyoto_strawberry_matcha_1797825061985.jpg",
+              "https://kettleandcrumbs.com/src/assets/images/menu_kettle_tandoori_melt_1797825062627.jpg"
+            ],
             "servesCuisine": ["Specialty Coffee", "Matcha", "Contemporary Indian Fusion"],
             "priceRange": "₹₹",
-            "openingHours": "Mo-Su 08:00-23:00",
+            "telephone": "+91-98000-00000",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Flagship Café District",
+              "addressLocality": "New Delhi",
+              "addressRegion": "DL",
+              "postalCode": "110001",
+              "addressCountry": "IN"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday",
+                  "Sunday"
+                ],
+                "opens": "08:00",
+                "closes": "23:00"
+              }
+            ],
             "hasMenu": "https://kettleandcrumbs.com/#collections",
+            "parentOrganization": {
+              "@id": "https://kettleandcrumbs.com/#organization"
+            },
             "sameAs": [
-              "https://instagram.com",
-              "https://maps.google.com",
-              "https://wa.me/910000000000"
+              "https://www.instagram.com/",
+              "https://www.google.com/maps"
             ]
           },
           {
@@ -96,24 +172,72 @@
             "@id": "https://kettleandcrumbs.com/#journal",
             "name": "The Kettle Journal",
             "description": "Short guides on single-origin coffee brewing, ceremonial matcha preparation, and contemporary Indian fusion café plates.",
+            "publisher": {
+              "@id": "https://kettleandcrumbs.com/#organization"
+            },
             "blogPost": [
               {
                 "@type": "BlogPosting",
                 "headline": "Dialing In Single-Origin Arabica: Water, Grind & Patience",
-                "datePublished": "2026-02-12",
-                "articleSection": "Coffee Craft"
+                "description": "How our baristas calibrate 92°C water, grind size, and a 45-second bloom for floral Chikmagalur pour-overs.",
+                "image": "https://kettleandcrumbs.com/src/assets/images/menu_saffron_cloud_latte_1797825062466.jpg",
+                "datePublished": "2026-02-12T08:00:00+05:30",
+                "dateModified": "2026-02-12T08:00:00+05:30",
+                "articleSection": "Coffee Craft",
+                "author": {
+                  "@type": "Organization",
+                  "name": "Kettle & Crumbs",
+                  "url": "https://kettleandcrumbs.com/"
+                },
+                "publisher": {
+                  "@id": "https://kettleandcrumbs.com/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://kettleandcrumbs.com/#blog-single-origin-arabica-pour-over-guide"
+                }
               },
               {
                 "@type": "BlogPosting",
                 "headline": "Beyond Green Lattes: Whisking First-Harvest Matcha with Balance",
-                "datePublished": "2026-01-24",
-                "articleSection": "Matcha Bar"
+                "description": "Why water below 80°C, fine sifting, and bamboo whisking turn first-harvest matcha into velvety jade foam.",
+                "image": "https://kettleandcrumbs.com/src/assets/images/menu_kyoto_strawberry_matcha_1797825061985.jpg",
+                "datePublished": "2026-01-24T08:00:00+05:30",
+                "dateModified": "2026-01-24T08:00:00+05:30",
+                "articleSection": "Matcha Bar",
+                "author": {
+                  "@type": "Organization",
+                  "name": "Kettle & Crumbs",
+                  "url": "https://kettleandcrumbs.com/"
+                },
+                "publisher": {
+                  "@id": "https://kettleandcrumbs.com/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://kettleandcrumbs.com/#blog-whisking-ceremonial-matcha-latte-guide"
+                }
               },
               {
                 "@type": "BlogPosting",
                 "headline": "Saffron, Chutney & Sourdough: Writing a New Indian Café Language",
-                "datePublished": "2025-12-18",
-                "articleSection": "Fusion Kitchen"
+                "description": "Pairing coriander-basil Desi pesto and char-grilled tandoori paneer with 36-hour slow-fermented country sourdough.",
+                "image": "https://kettleandcrumbs.com/src/assets/images/menu_indian_fusion_pasta_1797825063604.jpg",
+                "datePublished": "2025-12-18T08:00:00+05:30",
+                "dateModified": "2025-12-18T08:00:00+05:30",
+                "articleSection": "Fusion Kitchen",
+                "author": {
+                  "@type": "Organization",
+                  "name": "Kettle & Crumbs",
+                  "url": "https://kettleandcrumbs.com/"
+                },
+                "publisher": {
+                  "@id": "https://kettleandcrumbs.com/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://kettleandcrumbs.com/#blog-indian-fusion-sourdough-desi-pesto-guide"
+                }
               }
             ]
           },
@@ -161,9 +285,74 @@
   <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-champagne-beige selection:text-espresso-brown">
     <div id="root"></div>
     <noscript>
-      <div style="max-width: 720px; margin: 40px auto; padding: 24px; font-family: Georgia, serif;">
-        <h1>Kettle &amp; Crumbs — Brewed with Character. Served with Soul.</h1>
-        <p>Specialty café and contemporary Indian fusion kitchen serving single-origin Arabica coffee, ceremonial matcha, artisanal teas, gourmet milkshakes, and sourdough plates.</p>
+      <div style="max-width: 800px; margin: 40px auto; padding: 24px; font-family: Georgia, serif; line-height: 1.65; color: #1C1C18;">
+        <header>
+          <h1>Kettle &amp; Crumbs — A Little More Than Just a Café.</h1>
+          <p>Where exceptional brews meet extraordinary bites. Discover single-origin Arabica coffee, ceremonial matcha, artisanal teas, gourmet milkshakes, and contemporary Indian fusion sourdough plates.</p>
+          <nav aria-label="Primary Navigation">
+            <a href="#collections">Signature Collections</a> ·
+            <a href="#signature">House Originals</a> ·
+            <a href="#fusion-kitchen">Indian Fusion Kitchen</a> ·
+            <a href="#art-of-coffee">The Art of Coffee</a> ·
+            <a href="#ingredients">Premium Ingredients</a> ·
+            <a href="#story">Our Story</a> ·
+            <a href="#journal">The Kettle Journal</a> ·
+            <a href="#faq">FAQ</a> ·
+            <a href="#visit">Reserve a Table</a>
+          </nav>
+        </header>
+
+        <section id="collections">
+          <h2>Signature Collections</h2>
+          <p>Specialty Coffee from ₹140 includes single-origin Arabica espresso classics, 18-hour slow cold brews, and V60 hand pour-overs. Artisanal Tea from ₹150 features estate masala chai, Kashmiri saffron kahwa, Darjeeling first flush loose-leaf tea, and hibiscus berry coolers. Premium Matcha from ₹250 brings bamboo-whisked Japanese-style matcha lattes, dirty matcha, and sparkling yuzu matcha tonic. Gourmet Milkshakes from ₹240 include Belgian dark chocolate, roasted pistachio gelato, and spiced Biscoff caramel shakes.</p>
+        </section>
+
+        <section id="signature">
+          <h2>The Kettle Signature Collection</h2>
+          <ul>
+            <li>The Royal Pistachio Latte (₹320) — Espresso, house-churned roasted pistachio cream, and silky milk topped with crushed green pistachios.</li>
+            <li>The Kyoto Strawberry (₹340) — First-harvest Japanese-style matcha whisked over macerated house strawberry compote and chilled milk.</li>
+            <li>Saffron Cloud Latte (₹310) — Single-origin espresso with slow-steeped Kashmiri saffron milk foam and freshly crushed green cardamom.</li>
+            <li>The Crumbs Overload (₹350) — Dark Belgian chocolate milkshake layered with cocoa cookie crumble and chantilly cream.</li>
+            <li>The Kettle Tandoori Melt (₹360) — Char-grilled tandoori paneer, melted cheese, pickled shallots, and mint chutney in 36-hour toasted country sourdough.</li>
+          </ul>
+        </section>
+
+        <section id="fusion-kitchen">
+          <h2>The Indian Fusion Kitchen</h2>
+          <p>Our kitchen bridges bold regional Indian botanicals with contemporary café craft. Highlights include Desi Pesto Pasta tossed in fresh coriander-basil pesto with roasted pine nuts and blistered cherry tomatoes (₹340), Butter Chicken-inspired brioche sliders with spiced tomato makhani sauce and pickled onions (₹360), Tandoori Paneer Sourdough (₹320), Chaat-Spiced Avocado Tartine (₹310), and Cardamom Brioche French Toast (₹330).</p>
+        </section>
+
+        <section id="art-of-coffee">
+          <h2>The Art of Coffee</h2>
+          <p>Every cup begins with selected Arabica beans roasted in light, medium, and dark profiles. Guests can choose 9-bar espresso, 18-hour immersion cold brew, or precision V60 pour-over paired with farm whole dairy, skimmed milk, barista oat milk, or roasted almond milk, plus custom raw cane sweetness and small-batch house syrups.</p>
+        </section>
+
+        <section id="journal">
+          <h2>The Kettle Journal — Coffee, Matcha &amp; Indian Fusion Guides</h2>
+          <article>
+            <h3>Dialing In Single-Origin Arabica: Water, Grind &amp; Patience</h3>
+            <p>We rest every small-batch Chikmagalur and Baba Budangiri lot for seven days after roasting. For our house V60 recipe, we hold water strictly at 92°C with a 1:15.5 coffee-to-water ratio and a 45-second bloom to unlock floral jasmine, citrus, and toasted hazelnut notes.</p>
+          </article>
+          <article>
+            <h3>Beyond Green Lattes: Whisking First-Harvest Matcha with Balance</h3>
+            <p>Keeping water below 80°C preserves delicate amino acids so matcha stays bright jade and smooth without harsh bitterness. Sifting and whisking with a bamboo chasen builds silky micro-foam that pairs naturally with house strawberry compote.</p>
+          </article>
+          <article>
+            <h3>Saffron, Chutney &amp; Sourdough: Writing a New Indian Café Language</h3>
+            <p>Indian spices like coriander leaf, toasted cumin, saffron, and green cardamom bring brightness to modern café dishes. Our kitchen tested sourdough hydration levels for four months so every crust stays crisp beneath tandoori paneer and mint chutney.</p>
+          </article>
+        </section>
+
+        <footer>
+          <p>Brewed with Character. Served with Soul. Open daily 8:00 AM – 11:00 PM.</p>
+          <p>
+            <a href="/sitemap.xml">Sitemap</a> ·
+            <a href="/robots.txt">Robots.txt</a> ·
+            <a href="https://www.instagram.com/" rel="noopener noreferrer">Instagram @kettleandcrumbs</a> ·
+            <a href="https://www.google.com/maps" rel="noopener noreferrer">Google Maps</a>
+          </p>
+        </footer>
       </div>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>

@@ -64,7 +64,7 @@ export function ShareButtons({ title, anchor = '#journal' }: ShareButtonsProps) 
       </a>
 
       <a
-        href={`https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`}
+        href={`https://x.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`}
         target="_blank"
         rel="noopener noreferrer"
         className="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors underline underline-offset-4"
