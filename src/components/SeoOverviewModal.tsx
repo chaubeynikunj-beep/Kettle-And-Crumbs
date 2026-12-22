@@ -53,7 +53,7 @@ const TECHNICAL_ITEMS = [
   },
   {
     title: 'sitemap.xml',
-    detail: 'Lists canonical root URL and all key section anchors with priority and change frequency.',
+    detail: 'Generated with the active deployment origin and only canonical page URLs (no hash fragments).',
     href: '/sitemap.xml',
     linkLabel: 'View /sitemap.xml',
   },
